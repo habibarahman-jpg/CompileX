@@ -1,0 +1,32 @@
+#ifndef TOKENS_H
+#define TOKENS_H
+
+enum TokenType {
+    TOKEN_INT = 256,
+    TOKEN_FLOAT,
+    TOKEN_CHAR,
+    TOKEN_DOUBLE,
+    TOKEN_VOID,
+    TOKEN_RETURN,
+    TOKEN_IF,
+    TOKEN_ELSE,
+    TOKEN_WHILE,
+    TOKEN_FOR,
+
+    TOKEN_IDENTIFIER,
+    TOKEN_NUMBER,
+    TOKEN_OPERATOR,
+
+    TOKEN_LPAREN,
+    TOKEN_RPAREN,
+    TOKEN_LBRACE,
+    TOKEN_RBRACE,
+    TOKEN_SEMICOLON,
+    TOKEN_COMMA,
+
+    TOKEN_UNKNOWN
+};
+
+extern char tokenText[256];
+
+#endif

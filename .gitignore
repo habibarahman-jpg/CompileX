@@ -1,0 +1,16 @@
+# Generated executable files
+*.exe
+
+# Generated Flex file
+compiler/lex.yy.c
+
+# Temporary compiler input
+compiler/input.c
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompileX | C Compiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div class="brand">
+            <div class="brand-icon">CX</div>
+            <div>
+                <h1>CompileX</h1>
+                <p>C Compiler Workspace</p>
+            </div>
+        </div>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            Compiler Workspace
+        </div>
+    </header>
+
+    <main class="workspace">
+
+        <!-- LEFT SIDE: SOURCE CODE -->
+
+        <section class="editor-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Source Code</h2>
+                    <p>Write your C program below.</p>
+                </div>
+
+                <span class="file-label">C SOURCE FILE</span>
+            </div>
+
+            <div class="editor-container">
+
+                <div class="editor-toolbar">
+                    <span class="editor-file">
+                        <span class="file-dot"></span>
+                        input.c
+                    </span>
+
+                    <span class="language-label">C</span>
+                </div>
+
+                <textarea
+                    id="codeEditor"
+                    spellcheck="false"
+                    placeholder="// Write your C code here...">int main() {
+    int a = 10;
+    int b = 20;
+    int c = a + b;
+    int d = c * 2;
+    return d;
+}</textarea>
+
+            </div>
+
+            <div class="editor-actions">
+                <p>Ready to execute your program?</p>
+
+                <button id="compileBtn">
+                    <span class="run-icon">▶</span>
+                    Run Code
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE: COMPILER PHASES -->
+
+        <section class="compiler-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Compiler Pipeline</h2>
+                    <p>Six stages of compilation.</p>
+                </div>
+
+                <span class="phase-count">06 PHASES</span>
+            </div>
+
+
+            <div class="phase-grid">
+
+                <div class="phase-panel">
+                    <div class="phase-heading">
+                        <span class="phase-number">01</span>
+                        <h3>Lexical Analysis</h3>
+                    </div>
+
+                    <p class="phase-description">
+                        Tokenization and recognition
+                    </p>
+
+                    <pre id="lexicalOutput">Waiting for execution...</pre>
+                </div>
+
+
+                <div class="phase-panel">
+                    <div class="phase-heading">
+                        <span class="phase-number">02</span>
+                        <h3>Syntax Analysis</h3>
+                    </div>
+
+                    <p class="phase-description">
+                        Grammar and parsing
+                    </p>
+
+                    <pre id="syntaxOutput">Waiting for execution...</pre>
+                </div>
+
+
+                <div class="phase-panel">
+                    <div class="phase-heading">
+                        <span class="phase-number">03</span>
+                        <h3>Semantic Analysis</h3>
+                    </div>
+
+                    <p class="phase-description">
+                        Symbol table and validation
+                    </p>
+
+                    <pre id="semanticOutput">Waiting for execution...</pre>
+                </div>
+
+
+                <div class="phase-panel">
+                    <div class="phase-heading">
+                        <span class="phase-number">04</span>
+                        <h3>Intermediate Code Generation</h3>
+                    </div>
+
+                    <p class="phase-description">
+                        Three-address code generation
+                    </p>
+
+                    <pre id="intermediateOutput">Waiting for execution...</pre>
+                </div>
+
+
+                <div class="phase-panel">
+                    <div class="phase-heading">
+                        <span class="phase-number">05</span>
+                        <h3>Code Optimization</h3>
+                    </div>
+
+                    <p class="phase-description">
+                        Improving intermediate code
+                    </p>
+
+                    <pre id="optimizationOutput">Waiting for execution...</pre>
+                </div>
+
+
+                <div class="phase-panel">
+                    <div class="phase-heading">
+                        <span class="phase-number">06</span>
+                        <h3>Code Generation</h3>
+                    </div>
+
+                    <p class="phase-description">
+                        Target instruction generation
+                    </p>
+
+                    <pre id="codegenOutput">Waiting for execution...</pre>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>CompileX &copy; 2026 | C Compiler Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
